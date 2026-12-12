@@ -1,29 +1,120 @@
-<h1 align="center">Hi 👋, I'm Pawan</h1>
- <p align="center" ><img  src="https://github.com/Ponepk/Ponepk/blob/main/fotor-202403132200.png" alt="ponepk" height="250" width="250" /></p>
-<h3 align="center">A passionate frontend developer from India</h3>
+# 👋 Hi, I'm Pawan Vishwakarma
 
-<img src="https://guruprasad.codes/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcoder.41289687.gif&w=750&q=75" align="right" alt="computer-boy" width="400" height="300" />
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Pawan%20Vishwakarma&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20AI%2FML%20Enthusiast&descAlignY=55&descSize=18" width="100%" />
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ponepk&label=Profile%20views&color=0e75b6&style=flat" alt="ponepk" /> </p>
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Full+Stack+Web+Developer+%F0%9F%92%BB;AI+%26+Machine+Learning+Enthusiast+%F0%9F%A4%96;Exploring+Generative+AI+%26+LLMs+%F0%9F%A7%A0;Building+Creative+Digital+Experiences+%E2%9C%A8" alt="Typing SVG" />
+</a>
 
-- 🌱  **HTML/CSS/JS , REACT , PHP , MERN**
+<img src="https://komarev.com/ghpvc/?username=ponepk&label=PROFILE+VIEWS&color=00F7FF&style=for-the-badge" />
 
-- 📫 How to reach me **pawanvishwakarma200114@gmail.com**
+</div>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left" justify="space-evenly" >
-<a href="https://twitter.com/ponepk001" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="ponepk001" height="30" width="40"  /></a>
-<a href="https://linkedin.com/in/pawan vishwakarma" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="pawan vishwakarma" height="30" width="40"  /></a>
-  <a href="https://app.netlify.com/teams/ponepk/overview" target="blank"><img align="center" src="https://logowik.com/content/uploads/images/netlify-new-20234970.logowik.com.webp" alt="@jpone" height="30" width="40" /></a>
+---
+
+## 🚀 About Me
+
+<img align="right" alt="Coding Animation" width="330" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" />
+
+- 👨‍💻 I'm a developer from **India 🇮🇳**
+- 🎓 BCA Graduate from DAVV University.
+- 🌱 Exploring **Artificial Intelligence & Machine Learning**.
+- 💻 Working with **MERN Stack & Full Stack Development**.
+- 🧠 Learning **Generative AI, LLMs & AI-powered applications**.
+- 🔭 Interested in building real-world projects.
+- 🎯 Goal: Become a skilled Full Stack & AI Engineer.
+- ⚡ Fun fact: I love learning new technologies and playing flute & cricket.
+
+<br clear="right"/>
+
+## 🛠️ Tech Stack & Tools
+
+### 💻 Frontend Development
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+### ⚙️ Backend & Database
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ponepk&show_icons=true&locale=en&layout=compact" alt="ponepk" /></p>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres,php,java" />
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ponepk&show_icons=true&locale=en" alt="ponepk" /></p>
+### 🤖 AI / ML & Data Science
 
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python,numpy,pytorch,tensorflow,sklearn" />
+</p>
 
+<p>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/LLMs-00A67E?style=for-the-badge" />
+</p>
 
+### 🔧 Tools & Platforms
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman,netlify" />
+</p>
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ponepk&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ponepk&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=ponepk&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🏆 GitHub Achievements
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=ponepk&theme=tokyonight&no-frame=true&no-bg=true&margin-w=5&column=6" width="100%" />
+
+</div>
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="mailto:pawanvishwakarma200114@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://linkedin.com/in/pawan">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://twitter.com/ponepk001">
+<img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white" />
+</a>
+<a href="https://github.com/ponepk">
+<img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 "Code. Learn. Build. Innovate."
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer" width="100%" />
+
+**Thanks for visiting my profile! ⭐**
+
+</div>
